@@ -1,0 +1,5 @@
+package za.co.wethinkcode.model;
+
+public class Student {
+    // TODO: Inherit from User.
+}
